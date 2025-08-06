@@ -1,0 +1,27 @@
+{
+  "questions": {
+    "lost": "Do you feel lost?",
+    "shock": "Do you feel shocked, as if stunned?",
+    "opressed": "Do you feel oppressed or trapped?",
+    "humiliated": "Do you feel humiliated?",
+    "afraid": "Do you feel scared?",
+    "revolting": "Do you feel bad, disgusting?",
+    "abandoned": "Do you feel worthless, abandoned?",
+    "rejected": "Do you feel rejected?",
+    "silence": "No questions."
+  },
+  "answers": {
+    "pause": "Pause. Feel your feet, your body. Look around. Is there anyone or anything nearby that can give you support? What support can you give yourself right now?",
+    "look": "Look around you. Where can you find shelter? Is anything threatening you right now? What is the source of your discomfort? How can you give yourself shelter right now?",
+    "breathe": "Take a few breaths. Check if you can breathe fully. What can you praise yourself for right now? Do it. Is there someone who is proud of you just the way you are? Remember this person.",
+    "hug": "Whose embrace feels warm and safe to you? Who can comfort you in your deepest grief? What can you do to comfort yourself right now? Do it.",
+    "protect": "Remember who always stands up for you, defends you, who takes your side in any conflict. Straighten your back, feel that you are worthy of respect. How can you protect yourself right now?",
+    "love": "Who has always believed in you and still does? Imagine this person is next to you right now. Feel loved.",
+    "silence": "No advice."
+  },
+  "interface": {
+    "yes": "yes",
+    "no": "no",
+    "advice": "Advice"
+  }
+}

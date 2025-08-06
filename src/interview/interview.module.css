@@ -1,0 +1,10 @@
+.answers {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 70vw;
+}
+
+.answer {}
+
+.question {}
